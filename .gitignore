@@ -1,0 +1,50 @@
+
+# Compiled Java files
+*.class
+
+# Build output
+out/
+build/
+target/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# IDE - VS Code
+.vscode/
+
+# Gradle
+.gradle/
+.gradle-build/
+
+# Maven
+# target/ is already ignored above
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Java crash dumps
+hs_err_pid*
+replay_pid*
