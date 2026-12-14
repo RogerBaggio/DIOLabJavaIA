@@ -6,7 +6,7 @@ public class Exerc01 {
 
     public static void fundamentosLinguagemJava() {
         var scanner = new Scanner(System.in);
-        System.out.println("Voce escolheu Fundamentos da Linguagem de Programação Java.");
+        System.out.println("Voce escolheu Fundamentos da Linguagem de Programacao Java.");
         System.out.println("Escolha a atividade:");
         System.out.println("1. Calcular Idade");
         System.out.println("2. Calcular Area do Quadrado");
@@ -32,7 +32,7 @@ public class Exerc01 {
                 System.out.println("Voltando...");
                 break;
             default:
-                System.out.println("Opção inválida.");
+                System.out.println("Opcao invalida.");
         }
 
     }

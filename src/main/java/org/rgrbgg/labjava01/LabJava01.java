@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 import static org.rgrbgg.labjava01.Exerc01.fundamentosLinguagemJava;
 import static org.rgrbgg.labjava01.Exerc02.estruturasControleJava;
+import static org.rgrbgg.labjava01.javaBankChallange01.desafiosBancarios;
 
 public class LabJava01 {
 
@@ -12,6 +13,7 @@ public class LabJava01 {
         System.out.println("Escolha o modulo de exercicios:");
         System.out.println("1. Fundamentos da Linguagem de Programacao Java");
         System.out.println("2. Estruturas de Controle em Java");
+        System.out.println("3. Desafios Bancários");
         System.out.println("0. Sair");
         var opcao = scanner.nextInt();
 
@@ -22,11 +24,14 @@ public class LabJava01 {
             case 2:
                 estruturasControleJava();
                 break;
+            case 3:
+                desafiosBancarios();
+                break;
             case 0:
                 System.out.println("Saindo...");
                 break;
             default:
-                System.out.println("Opção inválida.");
+                System.out.println("Opcao invalida.");
         }
 
     }
