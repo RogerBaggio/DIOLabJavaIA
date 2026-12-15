@@ -2,7 +2,7 @@ package org.rgrbgg.labjava01;
 
 import java.util.Scanner;
 
-public class javaBankChallange01 {
+public class JavaBankChallange01 {
 
     public static void desafiosBancarios() {
         var scanner = new Scanner(System.in);
