@@ -2,10 +2,6 @@ package org.rgrbgg.labjava01;
 
 import java.util.Scanner;
 
-import static org.rgrbgg.labjava01.Exerc01.fundamentosLinguagemJava;
-import static org.rgrbgg.labjava01.Exerc02.estruturasControleJava;
-import static org.rgrbgg.labjava01.JavaBankChallange01.desafiosBancarios;
-
 public class LabJava01 {
 
     public static void main(String[] args) {
@@ -20,15 +16,16 @@ public class LabJava01 {
 
         switch (opcao) {
             case 1:
-                fundamentosLinguagemJava();
+                Exerc01.fundamentosLinguagemJava();
                 break;
             case 2:
-                estruturasControleJava();
+                Exerc02.estruturasControleJava();
                 break;
             case 3:
+                Exerc03.abstracaoEncapsulamentoJava();
                 break;
             case 9:
-                desafiosBancarios();
+                JavaBankChallange01.desafiosBancarios();
                 break;
             case 0:
                 System.out.println("Saindo...");
